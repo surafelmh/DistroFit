@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body class="auth">
+    <div class="auth-wrap">
+        <div class="auth-hero"><div class="big">🐧</div><h1>Distro<br>Fit</h1><ul><li>Take the quiz, get ranked matches</li><li>⚖️ Compare distros side by side</li><li>💬 Join the community discussions</li><li>Make the whole site your color</li></ul></div>
+        <div class="auth-form">
+            <h2>Welcome Back</h2>
+            <form action="/login" method="POST">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="btn btn-submit">Sign in</button>
+            </form>
+            <div class="divider"></div>
+            <div class="alt-action">New here? <a href="/register.html">Create an account</a></div>
+        </div>
+    </div>
+</body>
+</html>

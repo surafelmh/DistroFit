@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body class="auth">
+    <div class="auth-wrap">
+        <div class="auth-hero"><div class="big">🐧</div><h1>Distro<br>Fit</h1><ul><li>Take the quiz, get ranked matches</li><li>⚖️ Compare distros side by side</li><li>💬 Join the community discussions</li><li>🎨 Make the whole site your color</li></ul></div>
+        <div class="auth-form">
+            <h2>Create an Account</h2>
+            <form action="/signup" method="POST" data-validate>
+                <div class="row">
+                    <div class="form-group grow"><label for="fname">First name</label><input type="text" name="fname" id="fname" required></div>
+                    <div class="form-group grow"><label for="lname">Last name</label><input type="text" name="lname" id="lname" required></div>
+                </div>
+                <div class="form-group">
+                    <label for="userName">Username</label>
+                    <input type="text" name="userName" id="userName" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" autocomplete="new-password" required>
+                </div>
+                <button type="submit" class="btn btn-submit">Register</button>
+            </form>
+            <div class="divider"></div>
+            <div class="alt-action">Already have an account? <a href="/login.html">Login here</a></div>
+        </div>
+    </div>
+</body>
+</html>
